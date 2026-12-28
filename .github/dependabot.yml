@@ -1,0 +1,8 @@
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: "/"
+    schedule:
+      interval: monthly
+    # Keep security updates available without opening routine version updates.
+    open-pull-requests-limit: 0
